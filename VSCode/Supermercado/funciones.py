@@ -1,3 +1,8 @@
+#Integrantes: Ketlen Quispe, Luis Bustos 
+#Curso: 3D 
+#Fecha: 11-11-2026
+#Asignatura: Programación y Bases de Datos
+
 def productoMasCaro(productos):
     with open(productos, "r") as columna:
         mayor = 0
